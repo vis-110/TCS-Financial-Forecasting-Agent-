@@ -1,0 +1,75 @@
+TATA CONSULTANCY SERVICES LIMITED
+Q4 FY2026 EARNINGS CALL TRANSCRIPT
+Date: April 10, 2026
+Participants: CEO K Krithivasan, CFO Samir Seksaria, COO N Ganapathy Subramaniam
+
+OPENING REMARKS — CEO K KRITHIVASAN
+=====================================
+Thank you. Good evening everyone. Q4 FY2026 has been an excellent quarter for TCS. We delivered revenues of INR 70,698 crores, our strongest quarter ever, representing a growth of approximately 9.6% year-on-year and 5.4% sequentially. In constant currency terms, we grew approximately 4.5% year-on-year.
+
+Our operating margin for the quarter came in at 27.3%, which reflects our continued focus on operational efficiency, automation-led productivity gains, and disciplined cost management. We are very pleased with how margins have recovered and expanded over the past three quarters.
+
+REVENUE AND DEMAND COMMENTARY
+================================
+The demand environment continues to improve sequentially. We are seeing a broad-based recovery across our key verticals — BFSI, retail, manufacturing, and life sciences. North America remains our largest market and continues to recover with large deal closures picking up momentum. The UK and continental Europe showed signs of stabilisation after two quarters of softness.
+
+Our deal wins for Q4 FY2026 were strong with a Total Contract Value (TCV) of approximately USD 10.2 billion, which is one of our highest ever quarterly TCV numbers. This gives us significant revenue visibility for the next 12 to 18 months. Our pipeline is robust and management is confident of sustaining this growth trajectory.
+
+MARGIN OUTLOOK
+===============
+CFO Samir Seksaria: Our EBIT margin for Q4 was 27.3%, an improvement of 100 basis points sequentially. This was driven primarily by three factors: first, continued automation and AI-led productivity improvements; second, operating leverage from the strong revenue growth; and third, favourable currency movements. Going forward, we expect margins to remain in the 26.5% to 27.5% range for FY2027. The annual salary revision cycle, which typically happens in Q1, will create a headwind of approximately 150 to 200 basis points, but we expect automation benefits and revenue growth to offset most of this.
+
+AI AND GENAI INITIATIVES
+==========================
+We continue to see strong client interest and adoption of GenAI-led transformation programmes. Our annualised GenAI revenue run rate has crossed USD 1.8 billion, up from USD 1.5 billion last quarter. We have over 300 active GenAI engagements with clients across all major verticals. Our AI.Cloud platform is being adopted widely, and we are building AI-native solutions for several BFSI and retail clients. The management is very optimistic about GenAI becoming a significant revenue driver over the next two to three years.
+
+HIRING AND HEADCOUNT
+=====================
+We added approximately 5,000 net employees this quarter, taking our total headcount to approximately 607,000. Our attrition on a trailing twelve-month basis has stabilised at approximately 13.3%, which is the lowest level in the past two years. We are planning a fresher intake of approximately 40,000 for FY2027, which reflects our confidence in demand. Lateral hiring is also picking up selectively in high-demand skills such as AI, cloud, and cybersecurity.
+
+CLIENT SPENDING BEHAVIOUR
+===========================
+Client budgets for calendar year 2026 are showing improvement compared to 2025. We are seeing discretionary spending coming back, particularly in the BFSI vertical where several large transformation programmes were on hold. Clients are also allocating larger budgets for AI-led modernisation, which is a direct tailwind for TCS. That said, we continue to see some cautiousness from European clients in the manufacturing and retail sectors due to macroeconomic uncertainty.
+
+GEOGRAPHICAL TRENDS
+====================
+North America: Revenues of approximately USD 4.2 billion in Q4, growing 6% YoY in constant currency. Deal pipeline is strong, particularly in BFSI and healthcare.
+United Kingdom: Revenues grew approximately 3% in constant currency after two quarters of decline. Large deal ramp-ups are supporting growth.
+Continental Europe: Remains soft. Revenues were broadly flat in constant currency. We are monitoring the situation closely.
+Asia Pacific and MEA: Strong growth, up 11% YoY in constant currency, driven by Australia and the Middle East.
+India: Revenues grew 18% YoY, driven by government digital transformation programmes.
+
+RISKS
+======
+Management acknowledged the following risks for the near term:
+1. Macroeconomic uncertainty in continental Europe, particularly in Germany and France, could suppress IT spending from manufacturing and industrial clients.
+2. The annual salary revision in Q1 FY2027 will create margin headwinds of approximately 150 to 200 basis points that need to be absorbed through efficiency gains.
+3. Currency volatility, particularly USD depreciation against the Indian rupee, could impact reported revenues and margins.
+4. Talent availability in highly specialised AI and cloud skills remains a constraint on our ability to ramp some engagements quickly.
+5. Clients in the retail sector in the US and Europe continue to defer some long-cycle transformation programmes due to consumer spending uncertainty.
+
+OPPORTUNITIES
+===============
+Management highlighted the following opportunities for FY2027:
+1. GenAI adoption is accelerating across all verticals. Management expects GenAI revenues to reach USD 2.5 billion annualised run rate by end of FY2027.
+2. Large deal wins of USD 10.2 billion TCV provide strong revenue visibility and momentum.
+3. Recovery in discretionary BFSI spending in North America will benefit TCS disproportionately due to our strong client relationships.
+4. India market digital transformation programmes represent a multi-year growth opportunity.
+5. Cloud migration and AI-led modernisation remain large untapped opportunities across the client base.
+
+GUIDANCE
+=========
+Management guided for FY2027 revenue growth of 5% to 7% in constant currency terms, with EBIT margins in the 26.5% to 27.5% range. The company remains confident of sustaining its market leadership and delivering strong shareholder returns.
+
+ANALYST Q&A
+============
+Q: Can you give more colour on deal ramp timelines?
+A: CEO: Most of our Q4 TCV deals are expected to ramp within two to three quarters. We see revenue recognition beginning from Q2 FY2027 for the majority of these wins.
+
+Q: What is your outlook on headcount growth for FY2027?
+A: CFO: We plan to add net 20,000 to 25,000 employees in FY2027, with the bulk coming in through fresher intake in Q2 and Q3.
+
+Q: How are you thinking about margins in Q1 given the salary revision?
+A: CFO: Q1 will see a sequential margin decline of around 150 basis points purely due to the salary revision. We expect margins to recover through Q2 and Q3 as automation benefits accrue and revenue growth provides operating leverage.
+
+END OF TRANSCRIPT
